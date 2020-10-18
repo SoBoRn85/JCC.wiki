@@ -17,3 +17,6 @@ https://www.unrealengine.com/marketplace/en-US/product/stylized-pack-01
 
 Stylized Forest
 https://www.unrealengine.com/marketplace/en-US/product/stylized-forest-02
+
+VaFogOfWar
+https://www.unrealengine.com/marketplace/en-US/product/vafogofwar
